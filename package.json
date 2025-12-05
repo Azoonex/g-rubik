@@ -1,6 +1,8 @@
 {
   "dependencies": {
-    "init": "^0.1.2"
+    "@types/three": "^0.181.0",
+    "init": "^0.1.2",
+    "three": "^0.181.2"
   },
   "devDependencies": {
     "ts-loader": "^9.5.4",
